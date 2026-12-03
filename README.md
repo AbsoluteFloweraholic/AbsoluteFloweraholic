@@ -12,8 +12,8 @@
 𝓐𝓶𝓮𝓷.”
 
 
+<img width="736" height="447" alt="image" src="https://github.com/user-attachments/assets/1664dc07-efe2-48b0-ada7-45f3aec2be51" />
 
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/cccb3a71-9afd-449d-8ec6-64a2037c56cf" />
 
 𝓓𝓸𝓷'𝓽 𝓫𝓮 𝓼𝓬𝓪𝓻𝓮𝓭 𝓽𝓸 𝓽𝓪𝓵𝓴 𝓽𝓸 𝓶𝓮, 𝓲'𝓶 𝓪𝓵𝔀𝓪𝔂𝓼 𝓸𝓹𝓮𝓷 𝓯𝓸𝓻 𝓬𝓸𝓷𝓿𝓮𝓻𝓼𝓪𝓽𝓲𝓸𝓷𝓼. 
 
@@ -26,7 +26,8 @@
 
 
 
-<img width="736" height="422" alt="image" src="https://github.com/user-attachments/assets/c7b938f3-f0f9-40e9-9e37-9314e677b029" />
+<img width="850" height="314" alt="image" src="https://github.com/user-attachments/assets/99394b48-502e-4f5f-881f-91a735cd6b98" />
+
 
 
 [![Join Discord](https://img.shields.io/badge/JOIN_MY_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wEeZz9ySxg)
