@@ -32,7 +32,7 @@ a“𝓐𝓼𝓱𝓮𝓼 𝓽𝓸 𝓪𝓼𝓱𝓮𝓼. 𝓓𝓾𝓼𝓽 𝓽�
 <img width="736" height="422" alt="image" src="https://github.com/user-attachments/assets/c7b938f3-f0f9-40e9-9e37-9314e677b029" />
 
 
-
+[![Join Discord](https://img.shields.io/badge/JOIN_MY_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wEeZz9ySxg)
 
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31jkslm3htqoqzgt5qnkancqbn6q&cover_image=true&theme=default&show_offline=false&background_color=7a0000&interchange=true&profanity=false&hide_remaster=false&bar_color=000000)](https://spotify-github-profile.kittinanx.com/api/view?uid=31jkslm3htqoqzgt5qnkancqbn6q&redirect=true)
