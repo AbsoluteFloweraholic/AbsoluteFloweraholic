@@ -13,9 +13,6 @@
 
 
 
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/cccb3a71-9afd-449d-8ec6-64a2037c56cf" />
-
-
 <a href="https://absolutefloweraholic.atabook.org">
   <img src="YOUR_TSARITSA_IMAGE_URL" width="150">
 </a>
