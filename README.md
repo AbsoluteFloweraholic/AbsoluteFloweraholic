@@ -13,10 +13,7 @@
 
 
 
-<a href="https://absolutefloweraholic.atabook.org">
-  <img src="YOUR_TSARITSA_IMAGE_URL" width="150">
-</a>
-
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/cccb3a71-9afd-449d-8ec6-64a2037c56cf" />
 𝓓𝓸𝓷'𝓽 𝓫𝓮 𝓼𝓬𝓪𝓻𝓮𝓭 𝓽𝓸 𝓽𝓪𝓵𝓴 𝓽𝓸 𝓶𝓮, 𝓲'𝓶 𝓪𝓵𝔀𝓪𝔂𝓼 𝓸𝓹𝓮𝓷 𝓯𝓸𝓻 𝓬𝓸𝓷𝓿𝓮𝓻𝓼𝓪𝓽𝓲𝓸𝓷𝓼. 
 
 𝓓𝓝𝓘:
