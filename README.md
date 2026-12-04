@@ -32,6 +32,10 @@
 
 [![Join Discord](https://img.shields.io/badge/JOIN_MY_DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/wEeZz9ySxg)
 
+<a href="https://discord.gg/AfwwHxD8Gy">
+  <img src="https://img.shields.io/badge/JOIN%20OUR%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord">
+</a>
+
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31jkslm3htqoqzgt5qnkancqbn6q&cover_image=true&theme=default&show_offline=false&background_color=7a0000&interchange=true&profanity=false&hide_remaster=false&bar_color=000000)](https://spotify-github-profile.kittinanx.com/api/view?uid=31jkslm3htqoqzgt5qnkancqbn6q&redirect=true)
 <p align="center">
