@@ -26,7 +26,8 @@
 </div>
 
 
-<img width="736" height="447" alt="image" src="https://github.com/user-attachments/assets/1664dc07-efe2-48b0-ada7-45f3aec2be51" />
+<img width="1080" height="360" alt="image" src="https://github.com/user-attachments/assets/58d4128e-6c60-459f-8344-407a92ef5c97" />
+
 
 
 𝓓𝓸𝓷'𝓽 𝓫𝓮 𝓼𝓬𝓪𝓻𝓮𝓭 𝓽𝓸 𝓽𝓪𝓵𝓴 𝓽𝓸 𝓶𝓮, 𝓲'𝓶 𝓪𝓵𝔀𝓪𝔂𝓼 𝓸𝓹𝓮𝓷 𝓯𝓸𝓻 𝓬𝓸𝓷𝓿𝓮𝓻𝓼𝓪𝓽𝓲𝓸𝓷𝓼. 
@@ -40,7 +41,8 @@
 
 
 
-<img width="850" height="314" alt="image" src="https://github.com/user-attachments/assets/99394b48-502e-4f5f-881f-91a735cd6b98" />
+<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/7bbee1e8-f8a7-4aed-8f6e-454e3ddef1d3" />
+
 
 
 
