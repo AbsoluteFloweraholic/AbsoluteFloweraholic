@@ -1,6 +1,6 @@
 ![Profile Views](https://readmewidgets.dev/AbsoluteFloweraholic/views?v=1)
 
-![Typing Text](https://readmewidgets.dev/AbsoluteFloweraholic/typing?v=1)
+![Typing Text](https://readmewidgets.dev/AbsoluteFloweraholic/typing?static=true)
 
 
 𝓐𝓶𝓮𝓷.
