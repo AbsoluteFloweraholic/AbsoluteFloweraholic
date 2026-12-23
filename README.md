@@ -26,7 +26,8 @@
 </div>
 
 
-<img width="1080" height="360" alt="image" src="https://github.com/user-attachments/assets/58d4128e-6c60-459f-8344-407a92ef5c97" />
+<img width="2169" height="725" alt="image" src="https://github.com/user-attachments/assets/6ebe9905-a351-4cd1-9a14-31f5d40b0343" />
+
 
 
 
@@ -41,7 +42,8 @@
 
 
 
-<img width="1200" height="400" alt="image" src="https://github.com/user-attachments/assets/7bbee1e8-f8a7-4aed-8f6e-454e3ddef1d3" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d9d4f432-5647-4224-86d7-55f00cb9ca97" />
+
 
 
 
