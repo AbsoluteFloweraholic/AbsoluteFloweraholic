@@ -1,4 +1,4 @@
-<img src="https://readmewidgets.dev/AbsoluteFloweraholic/views?v=1" width="33%" alt="Profile Views"/>
+![Profile Views](https://readmewidgets.dev/AbsoluteFloweraholic/views?v=1)
 
 𝓐𝓼𝓱𝓮𝓼 𝓽𝓸 𝓪𝓼𝓱𝓮𝓼. 𝓓𝓾𝓼𝓽 𝓽𝓸 𝓭𝓾𝓼𝓽.<br/>
 𝓦𝓮 𝓪𝓻𝓮 𝓫𝓾𝓽 𝓯𝓵𝓮𝓮𝓽𝓲𝓷𝓰 𝓿𝓮𝓼𝓼𝓮𝓵𝓼 𝓸𝓯 𝓯𝓵𝓮𝓼𝓱, 𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭 𝓽𝓸 𝓻𝓮𝓽𝓾𝓻𝓷 𝓽𝓸 𝓽𝓱𝓮 𝓮𝓪𝓻𝓽𝓱 𝓯𝓻𝓸𝓶 𝔀𝓱𝓲𝓬𝓱 𝔀𝓮 𝔀𝓮𝓻𝓮 𝔀𝓻𝓸𝓾𝓰𝓱𝓽.
