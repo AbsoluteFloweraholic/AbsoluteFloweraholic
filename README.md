@@ -36,5 +36,4 @@
 </a>     Slipknot fan server.
 
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31jkslm3htqoqzgt5qnkancqbn6q&cover_image=true&theme=default&show_offline=false&background_color=7a0000&interchange=true&profanity=false&hide_remaster=false&bar_color=000000)](https://spotify-github-profile.kittinanx.com/api/view?uid=31jkslm3htqoqzgt5qnkancqbn6q&redirect=true)
-<p align="center">
+https://nowplayi.ng/miniplayer.php?refreshToken=AQBhPBxOsn_diOvsbyQSL3p64agz9jS69rmYyQkB3TUlnDaxxoMN0aSg1JZRx7ZLPV0C4FHg-zhG3iyVZoexPferacVEJlLUgUJznuDLawNWsPjaDgTPoS0LZS6946dPfck&showAlbum=true&showArtwork=true&showProgress=true&showPause=true&transparentBackground=false&hideOnPauseOrEmpty=false
