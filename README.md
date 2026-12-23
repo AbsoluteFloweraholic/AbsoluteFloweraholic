@@ -36,4 +36,3 @@
 </a>     Slipknot fan server.
 
 
-https://nowplayi.ng/miniplayer.php?refreshToken=AQBhPBxOsn_diOvsbyQSL3p64agz9jS69rmYyQkB3TUlnDaxxoMN0aSg1JZRx7ZLPV0C4FHg-zhG3iyVZoexPferacVEJlLUgUJznuDLawNWsPjaDgTPoS0LZS6946dPfck&showAlbum=true&showArtwork=true&showProgress=true&showPause=true&transparentBackground=false&hideOnPauseOrEmpty=false
